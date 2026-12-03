@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-work-memory
+      name: dsh-work-memory
+      config:
+        # 改这一行能让插件重新加载（apply 里不读 config 之外的东西）
+        reload_marker: 'v1-20261204'

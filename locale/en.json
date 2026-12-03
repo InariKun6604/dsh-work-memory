@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Work memory",
+    "description": "Memory for doing work: a fading log, plus one ruler used once a day to decide what is worth keeping.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "dsh-work-memory",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "给干活用的记忆：记流水、按一条尺子提拔、用得着的不会淡忘。",
+  "license": "MIT",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/InariKun6604/dsh-work-memory.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "notes",
+    "freelance"
+  ],
+  "author": "InariKun6604"
+}
